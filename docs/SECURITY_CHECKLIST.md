@@ -1,0 +1,11 @@
+Before real use:
+- Test RLS with separate admin and worker accounts.
+- Do not allow users to choose their own admin role.
+- Verify Worker ID + PIN server-side using hashed PINs and rate limiting.
+- Never expose service-role keys in frontend code.
+- Keep photo storage private and use signed URLs.
+- Audit attendance edits, salary changes, advances and payroll adjustments.
+- Calculate/finalize payroll server-side.
+- Back up payroll/payment records separately from temporary photo evidence.
+- Test deletion of photo objects and GPS evidence after 14 days.
+- Inform workers about selfie and location processing.

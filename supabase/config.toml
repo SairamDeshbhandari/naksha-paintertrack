@@ -1,0 +1,4 @@
+[functions.worker-auth]
+verify_jwt = false
+[functions.cleanup-attendance-selfies]
+verify_jwt = false

@@ -1,0 +1,1 @@
+export type Role='admin'|'worker';export interface Worker{ id:string;worker_code:string;full_name:string;is_active:boolean }
